@@ -19,4 +19,4 @@ This is a **remote** MCP server. Do not clone or build anything.
 
 3. Verify by calling the `whoami` tool. It should return the key type and scopes. Then call `list_workspaces` and pass a workspace on later data calls.
 
-A `401` means the key is missing, mistyped or revoked. A `403 FORBIDDEN` names the scope the key lacks.
+A `401` means the key is missing, mistyped or revoked. A `403 FORBIDDEN` names the scope the key lacks. A `403 PRODUCT_OUT_OF_SCOPE` means the key is for the other product family: `dh_live_` keys reach only Hub tools, and `dk_live_` keys only Cloud, Codexum and Roadmarq tools. Ask the user for a key for that product, or a personal `du_live_` key.
