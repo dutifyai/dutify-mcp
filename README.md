@@ -16,12 +16,12 @@ Transport: Streamable HTTP. Auth: `X-API-Key` header.
 
 ## What your agent can do
 
-193 tools across four products:
+189 tools across four products:
 
 | Product | Tools | What they cover |
 |---|---|---|
 | [Dutify Cloud](https://dutify.cloud) (project management) | `pm_*` (110) | Tasks, subtasks, comments, sprints, views, custom fields, tags, time tracking, automations, webhooks |
-| [Dutify Hub](https://hub.dutify.ai) (calls) | `hub_*` (32) | Call recordings, transcripts, summaries, search, Lens chat over your calls, send call items to Jira / ClickUp / Airtable |
+| [Dutify Hub](https://hub.dutify.ai) (calls) | `hub_*` (28) | Call recordings, transcripts, summaries, search, Lens chat over your calls, send call items to Jira / ClickUp / Airtable |
 | [Codexum](https://codexum.ai) (wiki) | `wiki_*` (25) | Spaces, pages, search, attachments, public sharing |
 | [Roadmarq](https://roadmarq.ai) (feature requests) | `fr_*` (18) | Feature requests, bugs, votes, comments, statuses |
 
